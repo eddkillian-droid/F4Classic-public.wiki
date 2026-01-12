@@ -63,7 +63,7 @@ Interior work follows the same general stages, with added standards:
 ----------------------------------------------------------------------------------------------------------------
 **Quality Expectations**
 - Work should aim to be review-ready, not “rough but promising.”
-- Meticulousness is expected
+- Meticulousness is expected.
 - Standards exist to support quality and collaboration, don't let them stifle your creativity.
 ----------------------------------------------------------------------------------------------------------------
 **Review & Iteration**
